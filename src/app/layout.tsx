@@ -6,6 +6,7 @@ import './globals.css'
 
 const dmSans = DM_Sans({
   subsets: ['latin'],
+  variable: '--font-dm-sans',
 })
 
 export const metadata: Metadata = {
@@ -20,7 +21,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${dmSans.className} antialiased`}>{children}</body>
+      <body className={`${dmSans.variable} antialiased`}>{children}</body>
     </html>
   )
 }
