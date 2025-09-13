@@ -1,7 +1,7 @@
 import { ReactNode } from 'react'
 
-import Footer from '@/app/(root)/Footer'
-import Navbar from '@/app/(root)/Navbar'
+import Footer from '@/app/(app)/(root)/Footer'
+import Navbar from '@/app/(app)/(root)/Navbar'
 import SkipLink from '@/components/SkipLink'
 
 interface HomeLayoutProps {
