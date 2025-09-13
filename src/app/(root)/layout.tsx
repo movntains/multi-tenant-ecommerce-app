@@ -2,6 +2,7 @@ import { ReactNode } from 'react'
 
 import Footer from '@/app/(root)/Footer'
 import Navbar from '@/app/(root)/Navbar'
+import SkipLink from '@/components/SkipLink'
 
 interface HomeLayoutProps {
   children: ReactNode
@@ -10,6 +11,8 @@ interface HomeLayoutProps {
 export default function HomeLayout({ children }: HomeLayoutProps) {
   return (
     <div className="flex min-h-screen flex-col">
+      <SkipLink />
+
       <Navbar />
 
       <main
