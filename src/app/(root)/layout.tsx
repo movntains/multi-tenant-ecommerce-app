@@ -1,5 +1,6 @@
 import { ReactNode } from 'react'
 
+import Footer from '@/app/(root)/Footer'
 import Navbar from '@/app/(root)/Navbar'
 
 interface HomeLayoutProps {
@@ -11,7 +12,14 @@ export default function HomeLayout({ children }: HomeLayoutProps) {
     <div className="flex min-h-screen flex-col">
       <Navbar />
 
-      {children}
+      <main
+        id="main"
+        className="flex-1 bg-[#F4F4F0]"
+      >
+        {children}
+      </main>
+
+      <Footer />
     </div>
   )
 }
