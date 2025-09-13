@@ -35,7 +35,7 @@ export default function Navbar() {
     >
       <Link
         href="/"
-        className="flex items-center pl-6"
+        className="ml-6 flex items-center focus-visible:ring-0 focus-visible:outline-2 focus-visible:-outline-offset-3 focus-visible:outline-black"
       >
         <span className={cn('text-5xl font-semibold', poppins.className)}>funroad</span>
       </Link>
@@ -56,14 +56,14 @@ export default function Navbar() {
         <Button
           asChild
           variant="secondary"
-          className="h-full rounded-none border-t-0 border-r-0 border-b-0 border-l bg-white px-12 text-lg hover:bg-pink-400 motion-safe:transition-colors"
+          className="h-full rounded-none border-t-0 border-r-0 border-b-0 border-l bg-white px-12 text-lg hover:bg-pink-400 focus-visible:-outline-offset-4 motion-safe:transition-colors"
         >
           <Link href="/login">Login</Link>
         </Button>
 
         <Button
           asChild
-          className="h-full rounded-none border-t-0 border-r-0 border-b-0 border-l bg-black px-12 text-lg text-white hover:bg-pink-400 hover:text-black motion-safe:transition-colors"
+          className="h-full rounded-none border-t-0 border-r-0 border-b-0 border-l bg-black px-12 text-lg text-white hover:bg-pink-400 hover:text-black focus-visible:-outline-offset-4 focus-visible:outline-pink-400 motion-safe:transition-colors"
         >
           <Link href="/register">Start Selling</Link>
         </Button>
@@ -73,7 +73,7 @@ export default function Navbar() {
         <Button
           aria-labelledby="mobile-nav-trigger"
           variant="ghost"
-          className="size-12 border-transparent bg-white"
+          className="mr-2 size-12 border-transparent bg-white p-0 hover:bg-white focus-visible:ring-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black"
           onClick={() => {
             setMobileNavIsOpen(true)
           }}

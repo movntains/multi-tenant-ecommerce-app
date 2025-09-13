@@ -36,7 +36,7 @@ export default function MobileNav(props: MobileNavProps) {
             <Link
               key={item.href}
               href={item.href}
-              className="flex w-full items-center p-4 text-left text-base font-medium hover:bg-black hover:text-white"
+              className="flex w-full items-center p-4 text-left text-base font-medium hover:bg-black hover:text-white focus-visible:ring-0 focus-visible:outline-2 focus-visible:-outline-offset-3 focus-visible:outline-black"
               onClick={() => {
                 setIsOpen(false)
               }}
@@ -48,7 +48,7 @@ export default function MobileNav(props: MobileNavProps) {
           <div className="border-t">
             <Link
               href="/login"
-              className="flex w-full items-center p-4 text-left text-base font-medium hover:bg-black hover:text-white"
+              className="flex w-full items-center p-4 text-left text-base font-medium hover:bg-black hover:text-white focus-visible:ring-0 focus-visible:outline-2 focus-visible:-outline-offset-3 focus-visible:outline-black"
               onClick={() => {
                 setIsOpen(false)
               }}
@@ -58,7 +58,7 @@ export default function MobileNav(props: MobileNavProps) {
 
             <Link
               href="/register"
-              className="flex w-full items-center p-4 text-left text-base font-medium hover:bg-black hover:text-white"
+              className="flex w-full items-center p-4 text-left text-base font-medium hover:bg-black hover:text-white focus-visible:ring-0 focus-visible:outline-2 focus-visible:-outline-offset-3 focus-visible:outline-black"
               onClick={() => {
                 setIsOpen(false)
               }}
